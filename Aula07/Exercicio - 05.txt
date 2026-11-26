@@ -1,0 +1,17 @@
+ex05.md — Decisão sobre o prazo e o escopo da Ouvidoria
+
+Como gerente de projeto, não vou cortar os quinze itens do backlog por conta própria, pois quatro dos sete itens que pretendo retirar são considerados essenciais pelo Product Owner. Primeiro, vou reunir o gerente do contrato ou patrocinador do projeto, o PO e a equipe para avaliar as alternativas.
+
+(i) Variável que vai ceder e quem tem autoridade
+
+Minha primeira proposta será reduzir o escopo da entrega inicial, mantendo as funcionalidades essenciais identificadas pelo PO. O gerente de projeto pode recomendar ajustes e negociar alternativas, mas não deve decidir sozinho sobre mudanças contratuais. Se a redução do escopo comprometer o objetivo do produto, vou propor ao patrocinador ou ao responsável pelo contrato o adiamento da data de entrega ou a aprovação de recursos adicionais. A decisão final dependerá da autoridade contratual dessa pessoa e das regras de aprovação do projeto.
+
+(ii) Como apresentar a decisão
+
+Vou apresentar um relatório com os quinze itens do backlog, os custos e os prazos estimados, as dependências técnicas e os impactos de cada alternativa. Também vou destacar os quatro itens que o PO considera essenciais, explicando por que sua retirada prejudicaria o propósito da Ouvidoria. Levarei três cenários para decisão: entregar um escopo reduzido na data prevista, renegociar a data para manter as funcionalidades essenciais ou aumentar o orçamento para ampliar a capacidade da equipe. A decisão aprovada será registrada e comunicada aos interessados.
+
+(iii) O que se perde e por que a qualidade não é negociável
+
+Se o escopo for reduzido, algumas funcionalidades secundárias ficarão para uma próxima versão, diminuindo a abrangência da primeira entrega. Se a data for adiada, haverá impacto no compromisso contratual e na expectativa dos usuários. Se o custo aumentar, será necessário aprovar recursos adicionais.
+
+A qualidade não deve ser tratada como uma variável a sacrificar, pois entregar no prazo um sistema instável, inseguro ou incapaz de cumprir sua finalidade não representa sucesso. A Ouvidoria precisa manter requisitos essenciais de segurança, confiabilidade e funcionamento. O objetivo é negociar escopo, prazo ou custo sem comprometer a qualidade mínima necessária para que o produto cumpra seu propósito.

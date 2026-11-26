@@ -1,0 +1,52 @@
+ex01.md: Pipeline CI/CD do Delivery
+
+(i) Classificação dos testes na pirâmide de testes
+A pirâmide de testes possui três níveis principais:
+- Base: testes unitários.
+- Meio: testes de integração.
+- Topo: testes ponta a ponta (E2E).
+
+Item	Verificação					Classificação
+(a)	Construir e empacotar o sistema			Build
+(b)	900 testes de unidade				Testes unitários (base)
+(c)	Verificação de estilo do código			Lint
+(d)	120 testes de integração			Testes de integração (meio)
+(e)	10 testes no navegador				Testes ponta a ponta (topo)
+(f)	Busca de senhas e tokens			Análise de segurança de código
+(g)	Busca de bibliotecas com vulnerabilidades	Análise de dependências
+(h)	Teste de carga					Teste de desempenho (performance)
+
+(ii) Pipeline executado a cada Pull Request
+O pipeline deve ser organizado em estágios, priorizando verificações rápidas e deixando testes mais demorados para depois.
+
+Estágio 1 — Verificações iniciais (paralelo)
+
+Executar simultaneamente:
+- (c) Verificação de estilo: 15 segundos.
+- (f) Busca de senhas e tokens: 10 segundos.
+Tempo do estágio: 15 segundos, pois as tarefas rodam em paralelo.
+
+Estágio 2 — Build e testes unitários (paralelo após o estágio 1)
+- (a) Construir e empacotar o sistema: 1 minuto.
+- (b) 900 testes unitários: 40 segundos.
+Tempo do estágio: 1 minuto, considerando execução paralela.
+
+Estágio 3 — Testes de integração e ponta a ponta (paralelo)
+- (d) 120 testes de integração: 4 minutos.
+- (e) 10 testes ponta a ponta: 9 minutos.
+Tempo do estágio: 9 minutos, considerando execução paralela.
+
+(iii) O que fica fora do pipeline e quando roda?
+Item (g) — Análise de vulnerabilidades nas bibliotecas (30 segundos)
+
+Pode ser executado em um processo agendado, por exemplo, diariamente ou semanalmente, além de verificações específicas quando houver atualização de dependências.
+
+Item (h) — Teste de carga (25 minutos)
+
+Deve ficar fora do pipeline de Pull Request, pois possui execução demorada.
+
+Pode ser executado:
+- Durante a integração ou publicação no ambiente de homologação.
+- Antes de uma versão importante entrar em produção.
+- Periodicamente, para avaliar o comportamento do sistema em horários de pico.
+

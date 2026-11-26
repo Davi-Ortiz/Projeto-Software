@@ -1,0 +1,97 @@
+ex02.md: Postmortem sem culpa
+Incidente: Falha na visualização de prontuários — versão 3.4.0
+
+1. Resumo do incidente
+Na segunda-feira, a versão 3.4.0 do sistema de prontuário da clínica-escola foi implantada simultaneamente em todos os servidores, contendo uma alteração na regra de controle de acesso aos prontuários.
+
+Após a implantação, às 8h10, os supervisores perderam a capacidade de visualizar os prontuários dos alunos sob sua responsabilidade.
+
+A equipe não recebeu nenhum alerta automático e só tomou conhecimento do problema às 8h40, após contato da coordenação.
+
+Depois de identificar a alteração na regra de acesso, o time tentou corrigir o problema por meio de uma nova implantação, mas não conseguiu resolver a situação. Às 10h30, decidiu reverter para a versão 3.3.2, normalizando o sistema às 10h45.
+
+O incidente provocou atrasos no início de 40 atendimentos.
+
+2. Linha do tempo
+
+Horário		Acontecimento
+
+7h50		Versão 3.4.0 implantada em todos os servidores.
+8h10		Supervisores deixam de visualizar os prontuários dos alunos.
+8h40		Coordenação comunica o problema ao time.
+9h15		Equipe identifica a alteração na regra de acesso como causa provável.
+9h20		Equipe tenta corrigir a regra e realizar nova implantação.
+10h30		Equipe decide abandonar a correção e reverter para a versão 3.3.2.
+10h45		Sistema normalizado.
+
+Tempo para descobrir (MTTD): 30 minutos.
+
+Contado entre o início do impacto às 8h10 e a identificação do problema pela equipe às 8h40.
+
+Tempo para mitigar (MTTR): 2 horas e 35 minutos.
+
+Contado entre o início do impacto às 8h10 e a normalização às 10h45.
+
+Também é importante observar que foram necessários 70 minutos entre a identificação da causa provável (9h15) e a decisão de reverter (10h30).
+
+3. Impacto
+- 40 atendimentos começaram atrasados.
+- Os supervisores ficaram impossibilitados de visualizar os prontuários dos alunos.
+- A operação da clínica-escola foi prejudicada durante aproximadamente 2 horas e 35 minutos.
+- A coordenação precisou entrar em contato com a equipe técnica para comunicar o incidente.
+- Houve perda de confiança na estabilidade do processo de implantação.
+Não há evidência no cenário de perda ou exposição de dados dos pacientes. O problema identificado foi de indisponibilidade de acesso.
+
+4. Causas contribuintes
+Causa 1 — Implantação simultânea em todos os servidores
+
+A versão 3.4.0 foi implantada de uma só vez, sem uma liberação gradual ou estratégia canário.
+
+Isso fez com que o problema atingisse todos os servidores simultaneamente, sem oportunidade de identificar a falha em uma parcela reduzida da operação.
+
+Causa 2 — Ausência de monitoramento específico da regra de acesso
+
+O sistema não possuía um alerta capaz de identificar que os supervisores estavam perdendo acesso aos prontuários dos alunos.
+
+O monitoramento não acompanhava adequadamente uma funcionalidade essencial do sistema.
+
+Causa 3 — Ausência de critério de rollback
+
+A equipe tentou corrigir a versão 3.4.0 durante 70 minutos, sem um critério previamente definido para interromper a tentativa e voltar à versão anterior.
+
+Isso prolongou o incidente e atrasou a recuperação do serviço.
+
+Causa 4 — Testes insuficientes de autorização
+
+O processo de validação não garantiu que os diferentes perfis de usuários mantivessem suas permissões corretas após a alteração.
+
+Faltou uma verificação automatizada que simulasse o acesso de supervisores aos prontuários dos alunos.
+
+5. O que funcionou bem e o que não funcionou?
+O que funcionou bem:
+- A equipe conseguiu identificar a alteração na regra de acesso como causa provável.
+- A versão anterior, 3.3.2, estava disponível para recuperação.
+- O rollback foi realizado e normalizou o sistema.
+- A equipe conseguiu restabelecer o funcionamento dos atendimentos.
+O que não funcionou:
+- A implantação ocorreu simultaneamente em todos os servidores.
+- Não existia alerta automático para identificar a perda de acesso.
+- A coordenação precisou comunicar o problema ao time.
+- A tentativa de correção demorou 70 minutos antes da decisão de rollback.
+- Os testes não identificaram previamente a falha de autorização.
+
+6. Plano de ação
+As ações abaixo buscam evitar que o mesmo tipo de incidente aconteça novamente.
+
+Ação	Responsável	Prazo
+Implementar implantação gradual ou canário, começando por uma parcela dos servidores.	DevOps	15 dias
+Criar testes automatizados para validar permissões de supervisores, alunos e demais perfis.	Desenvolvedor responsável pelo backend	7 dias
+Configurar alertas para falhas de autorização e aumento de erros de acesso aos prontuários.	Equipe de monitoramento	10 dias
+Definir critérios objetivos de rollback, incluindo tempo máximo de tentativa de correção em incidentes críticos.	Líder técnico	5 dias
+Automatizar o rollback para a última versão estável.	DevOps	20 dias
+
+
+As ações deverão ser verificadas por meio de evidências: execução dos testes, configuração dos alertas, registro de implantação canário e simulação de rollback.
+		
+		
+		

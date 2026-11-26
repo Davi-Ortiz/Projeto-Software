@@ -1,0 +1,36 @@
+ex03.md — MVP: Marketplace de serviços autônomos
+
+Objetivo: validar se existe demanda real por um marketplace de serviços autônomos antes de investir na construção de uma plataforma completa.
+
+O projeto possui dois fundadores, um desenvolvedor contratado e uma reserva financeira que dura apenas seis meses. A principal incerteza é se existem clientes e prestadores interessados em utilizar a plataforma. 
+GitHub
+
+1. Hipótese
+Acreditamos que pessoas que precisam contratar serviços locais têm interesse em utilizar uma plataforma que facilite a localização de prestadores autônomos e a contratação desses serviços.
+
+Também acreditamos que os prestadores terão interesse em divulgar seus serviços e conseguir novos clientes por meio dessa plataforma.
+2. Como medir
+Para testar essa hipótese, vamos desenvolver um MVP simples, sem construir inicialmente toda a estrutura do marketplace.
+
+Funcionalidades do MVP:
+- Uma página para apresentar a proposta da plataforma.
+- Um formulário para clientes solicitarem serviços.
+- Um formulário para prestadores cadastrarem seus serviços.
+- Um processo manual de aproximação entre clientes e prestadores.
+- Acompanhamento das solicitações e contratações realizadas.
+Inicialmente, não será necessário desenvolver pagamentos integrados, retenção de dinheiro ou sistema de avaliações.
+
+Métricas de validação:
+- Quantidade de clientes interessados.
+- Quantidade de prestadores cadastrados.
+- Número de solicitações recebidas.
+- Número de serviços efetivamente contratados.
+O objetivo é descobrir se as pessoas realmente utilizariam o serviço, e não apenas se achariam a ideia interessante.
+3. Critério de decisão
+O experimento terá duração de 30 dias.
+
+Critério definido:
+
+Se conseguirmos realizar pelo menos 10 contratações efetivas em até 30 dias, utilizando o processo simplificado, consideraremos que existe um sinal inicial de demanda e poderemos avançar para uma versão mais completa da plataforma.
+
+Caso não alcancemos esse resultado, devemos revisar a proposta, investigar as dificuldades encontradas e considerar mudanças no público-alvo ou no modelo de negócio antes de investir mais dinheiro.

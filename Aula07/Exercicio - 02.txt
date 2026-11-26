@@ -1,0 +1,7 @@
+ex02.md — Problemas da acumulação dos papéis de GP e PO
+
+1. Os fundadores decidem lançar a plataforma rapidamente para cumprir o prazo, deixando de lado funcionalidades importantes para os clientes, como avaliações dos profissionais. Nesse caso, o chapéu de Product Owner deveria prevalecer, priorizando as funcionalidades que geram mais valor para os usuários, mesmo que seja necessário rever o prazo.
+
+2. Com pouco dinheiro em caixa, os fundadores decidem reduzir os testes e lançar o marketplace antes de verificar se os pagamentos e os cadastros funcionam corretamente. Nesse caso, o chapéu de gerente de projeto deveria prevalecer, avaliando os riscos, os recursos disponíveis e os impactos de um lançamento com falhas.
+
+3. Os fundadores decidem adicionar várias funcionalidades solicitadas por alguns usuários, como chat interno e agendamento automático, sem avaliar se elas são realmente prioritárias. Isso aumenta o custo e atrasa a entrega. Nesse caso, o chapéu de Product Owner deveria prevalecer, priorizando as funcionalidades de maior valor e mantendo o escopo alinhado às necessidades dos usuários.

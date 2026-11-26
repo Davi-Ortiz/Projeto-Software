@@ -1,0 +1,69 @@
+ex02.md: Caminho do commit à produção
+
+O prontuário da clínica-escola deve seguir um fluxo de CI/CD com ambientes separados, garantindo que cada versão seja testada antes de chegar aos usuários.
+
+Um ponto importante: o sistema deve ser construído uma única vez. O mesmo artefato gerado no pipeline será promovido entre os ambientes, sem reconstruir o sistema em cada etapa.
+
+1. Fluxo do commit à produção
+1. Commit / Repositório Git
+
+Desenvolvedor envia alterações e abre Pull Request
+2. CI — Build e testes
+
+Build único, testes automatizados e geração do artefato
+Portão automático
+3. Desenvolvimento
+
+Validação técnica e testes funcionais
+Portão automático
+4. Homologação
+
+Testes de aceitação com dados fictícios ou sintéticos
+Portão manual — equipe responsável
+5. Comitê de ética
+
+Aprovação formal da baseline identificada por uma tag
+Portão manual — comitê de ética
+6. Produção
+
+Promoção do mesmo artefato aprovado
+Implantação automatizada após autorização
+
+
+
+2. Detalhamento dos ambientes
+
+1. Desenvolvimento
+- (i) Pergunta: O sistema está funcionando corretamente durante o desenvolvimento?
+- (ii) Configuração: Banco de dados de desenvolvimento, credenciais próprias e dados fictícios.
+- (iii) Portão: Automático, após aprovação do build e dos testes obrigatórios pelo pipeline.
+
+2. Homologação
+- (i) Pergunta: O sistema está pronto para ser utilizado conforme as necessidades da clínica-escola?
+- (ii) Configuração: Banco de dados isolado, serviços de teste e dados fictícios ou sintéticos. Nunca utilizar cópias de prontuários reais da produção.
+- (iii) Portão: Manual, aberto pela equipe responsável pela homologação após validar os testes funcionais e de aceitação.
+
+3. Comitê de ética
+- (i) Pergunta: A versão atende aos requisitos éticos e está autorizada para utilização?
+- (ii) Configuração: Identificação da versão aprovada por uma baseline, registrada por meio de uma tag Git.
+- (iii) Portão: Manual, aberto pelo comitê de ética após analisar e aprovar formalmente a baseline.
+
+4. Produção
+- (i) Pergunta: O sistema está pronto para atender aos usuários reais da clínica-escola?
+- (ii) Configuração: Banco de dados real, credenciais seguras, acesso restrito, monitoramento e configurações específicas de produção.
+- (iii) Portão: Manual para autorizar a liberação; depois da autorização, a implantação pode ser automatizada.
+
+3. Entrega contínua ou implantação contínua?
+O prontuário faz entrega contínua?
+
+Sim. O sistema passa por build, testes e homologação, ficando pronto para produção. Entretanto, a liberação depende da aprovação manual do comitê de ética, que autoriza uma baseline específica.
+
+O prontuário faz implantação contínua?
+
+Não. A implantação contínua exige que as alterações aprovadas sejam implantadas automaticamente em produção, sem uma aprovação manual de liberação. Como existe a aprovação obrigatória do comitê de ética, esse processo não é de implantação contínua.
+
+4. Cuidados importantes
+- Artefato único: construir uma vez e promover o mesmo pacote entre os ambientes.
+- Baseline: o comitê aprova uma versão identificada por tag, não simplesmente o conteúdo que estiver na homologação.
+- Dados: dados de saúde reais não devem ser copiados da produção para homologação. Utilizar dados fictícios ou sintéticos.
+- Segurança: cada ambiente deve possuir credenciais, permissões e configurações próprias.

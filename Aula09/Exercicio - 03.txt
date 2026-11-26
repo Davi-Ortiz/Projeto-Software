@@ -1,0 +1,45 @@
+3. ex03.md — Desafio: Estratégia de ramificação do prontuário
+
+Objetivo: recomendar uma estratégia de ramificação adequada ao projeto, considerando a equipe, a aprovação do comitê de ética e a auditoria externa.
+
+(i) Estratégia de ramificação recomendada
+Minha recomendação é utilizar GitHub Flow.
+
+O projeto possui cinco desenvolvedores, apenas uma versão em produção e uma necessidade de aprovação formal antes da implantação.
+
+O GitFlow não é a melhor escolha porque foi pensado principalmente para produtos que possuem várias versões em uso simultaneamente, como aplicativos instalados em diferentes clientes.
+
+Nesse projeto, manter um develop permanente e um ramo release aguardando a reunião mensal do comitê criaria períodos de integração tardia. Isso aumentaria o risco de conflitos e dificultaria identificar exatamente qual versão está sendo aprovada.
+
+O GitHub Flow é mais adequado porque trabalha com:
+- Uma branch principal chamada main.
+- Branches temporárias e curtas para cada funcionalidade ou correção.
+- Pull Requests para revisão e aprovação das alterações.
+- Integração das mudanças na main após as verificações necessárias.
+A main deve permanecer sempre em condição de ser implantada, com testes e verificações automáticas.
+
+(ii) Como a aprovação do comitê entra no fluxo?
+
+O comitê de ética deve aprovar uma baseline, ou seja, um retrato específico e imutável do sistema, e não uma branch que continua recebendo alterações.
+
+O fluxo proposto será:
+1. Os desenvolvedores trabalham em branches curtas, como feature/controle-acesso ou fix/registro-auditoria.
+2. Cada alteração passa por Pull Request, revisão de código e testes.
+3. Após a integração, o time prepara uma versão candidata para implantação.
+4. Essa versão recebe uma tag específica no Git, por exemplo, v1.2.0-rc.1.
+5. O comitê de ética analisa e aprova exatamente aquela versão, identificada pela tag e pelo hash do commit.
+6. Após a aprovação, a equipe implanta exatamente o código aprovado, sem alterações posteriores.
+7. A auditoria externa consulta a tag, o histórico dos commits, os Pull Requests e o registro formal de aprovação para confirmar que a versão em produção corresponde à versão aprovada.
+
+(iii) O que se perde com essa recomendação em relação ao GitFlow?
+
+Ao escolher GitHub Flow, perdemos parte da separação formal de ambientes e etapas que o GitFlow proporciona.
+
+Principalmente:
+- Branch develop permanente: não teremos um ramo exclusivo para acumular e integrar todas as funcionalidades antes de chegar à versão principal.
+- Branch release: não teremos um ramo separado para estabilizar uma versão durante um período de preparação.
+- Organização de hotfixes: não teremos um fluxo específico de branches para correções emergenciais em produção.
+Entretanto, essas perdas não justificam a adoção de um modelo mais complexo para uma equipe pequena que mantém apenas uma versão em produção.
+
+Podemos compensar essa ausência com revisões obrigatórias, testes automatizados, tags imutáveis e controle formal das aprovações.
+

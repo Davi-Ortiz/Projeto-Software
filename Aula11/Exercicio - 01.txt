@@ -1,0 +1,38 @@
+ex01.md: Estratégias de implantação e gerenciamento de riscos
+
+A análise deve considerar dois fatores: a probabilidade de dar errado e o impacto caso aconteça. Com base nisso, escolhemos a estratégia de implantação e planejamos como voltar à versão anterior caso necessário.
+
+(a) Corrigir um erro de digitação no nome de um prato
+- Probabilidade: Baixa — é uma alteração simples de texto, com pouca possibilidade de afetar outras funcionalidades.
+- Impacto: Baixo — um erro no nome do prato pode causar confusão, mas não compromete o funcionamento do sistema.
+- Estratégia de implantação: Direta, sem necessidade de feature flag.
+- Caminho de volta: Restaurar o nome anterior por meio de um novo commit ou rollback da versão.
+
+(b) Acrescentar a tela "acompanhe seu pedido"
+- Probabilidade: Média — por ser uma funcionalidade nova, podem surgir problemas de interface, integração ou atualização das informações.
+- Impacto: Baixo — ninguém depende dessa funcionalidade atualmente, portanto uma falha não compromete os pedidos existentes.
+- Estratégia de implantação: Gradual, utilizando uma feature flag para liberar a funcionalidade inicialmente para um grupo pequeno de usuários.
+- Caminho de volta: Desativar a feature flag, ocultando a funcionalidade sem precisar remover o código implantado.
+
+(c) Passar a aceitar Pix, mantendo o cartão
+- Probabilidade: Média — a integração com o Pix envolve comunicação com serviços financeiros, confirmação de pagamentos e possíveis falhas de processamento.
+- Impacto: Alto — erros podem gerar cobranças duplicadas, pagamentos não reconhecidos ou prejuízos financeiros.
+- Estratégia de implantação: Canário, utilizando feature flag para habilitar o Pix inicialmente para uma pequena parcela dos usuários, mantendo o cartão disponível.
+- Caminho de volta: Desativar a feature flag do Pix imediatamente, mantendo o pagamento por cartão funcionando normalmente.
+
+(d) Mudar o arredondamento do frete, que hoje é feito para baixo
+- Probabilidade: Média — alterações em cálculos financeiros podem gerar diferenças inesperadas nos valores cobrados.
+- Impacto: Alto — um erro pode provocar cobranças incorretas, prejuízos ou insatisfação dos clientes.
+- Estratégia de implantação: Gradual, utilizando feature flag para controlar a nova regra de arredondamento e liberar inicialmente para um grupo reduzido.
+- Caminho de volta: Desativar a feature flag e retornar à regra anterior de arredondamento.
+
+(e) Dividir a coluna nome_cliente em nome e sobrenome
+- Probabilidade: Alta — alterações estruturais no banco de dados podem causar incompatibilidade entre versões antigas e novas da aplicação.
+- Impacto: Alto — falhas podem comprometer a leitura, gravação e integridade dos dados dos clientes e pedidos.
+- Estratégia de implantação: Expandir e contrair (Expand and Contract), em três implantações:
+
+  1. Primeira implantação (Expand): criar as colunas nome e sobrenome, mantendo nome_cliente. Adaptar a aplicação para gravar nas três colunas e conseguir ler tanto o formato antigo quanto o novo.
+  2. Segunda implantação (migração): preencher as novas colunas com os dados existentes, validar a migração e passar a utilizar as novas colunas como fonte principal.
+  3. Terceira implantação (Contract): depois de confirmar que nenhuma versão da aplicação utiliza nome_cliente, remover a coluna antiga.
+
+- Caminho de volta: Manter a coluna antiga durante as primeiras etapas, permitindo retornar à versão anterior sem perder dados. Antes de removê-la, garantir que a migração esteja validada e que exista backup recuperável.

@@ -1,0 +1,51 @@
+1. ex01.md — Itens de configuração do prontuário
+Objetivo: classificar os dez itens conforme as regras de controle de versão e configuração.
+
+A regra principal da seção 2 é: se uma alteração nesse item puder quebrar alguma coisa ou fazer alguém se enganar, ele deve ter versão e histórico.
+
+Classificação dos dez itens:
+Item | Classificação | Justificativa
+
+(a) Código da aplicação -> Versionar
+Justificativa: É a base do sistema e precisa de histórico de alterações.
+
+(b) .env com senha do banco de produção -> Nunca versionar
+Justificativa: Contém segredo que pode comprometer a segurança do banco.
+
+(c) Migrações do banco -> Versionar 
+Justificativa: Permitem controlar as alterações na estrutura do banco de dados.
+
+(d) Cópia do banco de homologação com prontuários reais -> Nunca versionar
+Justificativa: Contém dados pessoais sensíveis de saúde, protegidos pela LGPD.
+
+(e) package-lock.json -> Versionar
+Justificativa: Registra as versões exatas das dependências utilizadas.
+
+(f) node_modules/ -> Nunca versionar
+Justificativa: São bibliotecas baixadas e podem ser reconstruídas pelas dependências.
+
+(g) Regra de quem pode ver qual prontuário -> Versionar
+Justificativa: É uma configuração importante para segurança e auditoria.
+
+(h) Dockerfile -> Versionar 
+Justificativa: Define como o ambiente da aplicação será construído.
+
+(i) Termo de consentimento aprovado pelo comitê de ética -> Versionar
+Justificativa: É um documento controlado cuja versão aprovada precisa ser rastreável.
+
+(j) Configurações do editor de um desenvolvedor	-> Nunca versionar 
+Justificativa: São configurações pessoais que não fazem parte do sistema.
+
+Onde ficam os itens que nunca devem ser versionados?
+Item | Onde deve ficar
+(b) Senha do banco	
+R= Cofre de segredos ou variável de ambiente protegida. No repositório, somente um .env.example sem senhas.
+
+(d) Banco com prontuários reais
+R= Banco de dados protegido, com controle rigoroso de acesso. Para testes, utilizar dados fictícios ou anonimizados adequadamente.
+
+(f) node_modules/	
+R= É gerado novamente durante a instalação das dependências.
+
+(j) Configurações pessoais do editor	
+R= Na própria máquina do desenvolvedor, ignoradas pelo .gitignore.

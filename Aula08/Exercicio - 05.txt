@@ -1,0 +1,66 @@
+ex05.md — Desafio: Design Thinking na Ouvidoria municipal
+
+(i) A abordagem responde à pergunta que o projeto tem?
+
+Não considero que uma oficina de Design Thinking de dois dias seja a abordagem mais adequada como atividade principal deste projeto.
+
+O projeto da Ouvidoria municipal possui características diferentes de um produto novo que ainda precisa descobrir qual problema resolver.
+
+A Ouvidoria já possui uma finalidade definida: permitir que os cidadãos registrem manifestações sobre os serviços públicos, acompanhar os encaminhamentos e garantir respostas dentro dos prazos legais.
+
+Além disso, o projeto possui:
+- Contrato público com escopo definido em edital.
+- Prazo de oito meses para conclusão.
+- Multa por atraso.
+- Necessidade de cumprir exigências legais e de auditoria.
+- Alterações de escopo condicionadas à aprovação de aditivos contratuais, que podem levar de 30 a 60 dias.
+A principal questão do projeto não é descobrir qual produto desenvolver, mas como gerenciar as restrições contratuais, o relacionamento com o cliente e a governança para entregar o que foi contratado sem comprometer o prazo e o cumprimento das obrigações legais.
+
+O Design Thinking poderia ajudar a compreender melhor as necessidades dos usuários, mas não resolveria diretamente os principais desafios de gestão desse projeto.
+
+(ii) O que proponho no lugar?
+
+Proponho utilizar os dois dias para realizar uma oficina de planejamento e alinhamento contratual, com foco em requisitos, riscos, responsabilidades e governança.
+
+A ideia é produzir decisões concretas para orientar a execução do projeto.
+
+Primeiro dia — Análise do contrato e alinhamento de requisitos
+
+Atividades:
+1. Analisar o escopo definido no edital e identificar todas as entregas obrigatórias.
+2. Comparar as exigências contratuais com as necessidades operacionais da Ouvidoria.
+3. Identificar possíveis divergências entre o que foi contratado e o que os usuários esperam.
+4. Mapear os principais stakeholders e seus interesses.
+5. Identificar riscos relacionados aos prazos legais, às denúncias anônimas e à publicação de estatísticas.
+Resultado esperado: uma matriz de requisitos, responsabilidades e riscos, identificando os pontos que precisam de atenção durante a execução.
+
+Segundo dia — Governança e tomada de decisão
+
+Atividades:
+1. Definir os responsáveis pelas aprovações e validações.
+2. Estabelecer critérios de aceite para cada entrega.
+3. Criar um fluxo formal para solicitação e aprovação de mudanças.
+4. Definir como serão registradas e tratadas as solicitações que não fazem parte do contrato.
+5. Estabelecer um processo de acompanhamento dos prazos e riscos.
+6. Definir como serão tratadas as divergências entre a fornecedora e os representantes da prefeitura.
+Resultado esperado: um plano de governança com responsabilidades definidas, critérios de aceite, controle de mudanças e mecanismos de acompanhamento.
+
+Dessa maneira, os dois dias serão utilizados para produzir instrumentos que ajudem a equipe a tomar decisões e executar o projeto dentro das condições estabelecidas.
+(iii) O que se perde com essa proposta em relação à oficina de Design Thinking?
+Ao substituir a oficina de Design Thinking por uma atividade focada em planejamento e governança, perdemos parte da oportunidade de explorar as necessidades dos usuários de maneira mais profunda.
+
+Principalmente:
+- Empatia: menor aprofundamento nas experiências dos cidadãos que utilizam a Ouvidoria.
+- Ideação: menos espaço para explorar soluções alternativas e inovadoras.
+- Prototipagem: menor oportunidade de criar e testar protótipos com os usuários.
+- Descoberta de necessidades: podemos deixar de identificar dificuldades que não estão descritas no edital ou nos requisitos contratuais.
+Entretanto, essa perda pode ser parcialmente reduzida com entrevistas direcionadas a cidadãos e servidores, sem transformar os dois dias em uma oficina completa de Design Thinking.
+
+Conclusão:
+
+Minha proposta é priorizar o planejamento contratual e a governança, porque são os pontos que representam os maiores riscos para o sucesso da Ouvidoria municipal.
+
+O projeto possui escopo formal, prazo definido, penalidades por atraso e procedimentos específicos para alterações contratuais. Portanto, a necessidade principal é garantir que a equipe consiga cumprir as obrigações assumidas e administrar corretamente as mudanças.
+
+O Design Thinking não precisa ser descartado completamente, mas deve ser utilizado de maneira complementar, principalmente para compreender as necessidades dos cidadãos e melhorar a experiência de utilização da Ouvidoria.
+

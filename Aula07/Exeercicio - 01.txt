@@ -1,0 +1,15 @@
+ex01.md — Separação das decisões
+
+(a) Qual item entra na próxima entrega: Product Owner.
+(b) Pedir prorrogação ao cliente: Gerente de projeto.
+(c) Quantos itens cabem na iteração: Time.
+(d) Escalar um risco à diretoria: Gerente de projeto.
+(e) Descartar uma funcionalidade que ninguém usou: Product Owner.
+(f) Como dividir o sistema em módulos: Time.
+(g) Contratar mais uma pessoa: Gerente de projeto.
+(h) Adiar a integração com o legado por causa de risco técnico: Time.
+
+Resumo:
+- Product Owner: decide o quê será feito e por quê, priorizando o valor do produto.
+- Gerente de projeto: gerencia prazos, recursos, riscos e comunicação.
+- Time: define como o sistema será desenvolvido e estima sua capacidade de entrega.

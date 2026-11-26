@@ -1,0 +1,27 @@
+ex04.md — Matriz Poder × Interesse do prontuário de clínica-escola
+
+1. Alto poder e alto interesse — Gerência da clínica-escola
+Estratégia: Gerenciar de perto.
+O que recebe: relatórios de andamento, indicadores de atendimento, problemas críticos, riscos de segurança e informações sobre o funcionamento do sistema.
+Frequência: reuniões semanais e notificações imediatas em caso de incidentes críticos.
+
+2. Alto poder e baixo interesse — Comitê de ética
+Estratégia: Manter satisfeito.
+O que recebe: informações sobre privacidade, proteção dos dados dos pacientes, controle de acesso aos prontuários e conformidade com as regras éticas aplicáveis.
+Frequência: relatórios nos principais marcos do projeto e sempre que houver mudanças relevantes no tratamento dos dados ou riscos éticos.
+
+3. Baixo poder e alto interesse — Pacientes
+Estratégia: Manter informados.
+O que recebem: orientações sobre agendamentos, acesso aos próprios dados permitidos, avisos de indisponibilidade e instruções para utilização do sistema.
+Frequência: notificações conforme os eventos de atendimento e comunicados sempre que houver mudanças importantes no serviço.
+
+4. Alto poder e alto interesse — Professores supervisores
+Estratégia: Gerenciar de perto.
+O que recebem: informações sobre os prontuários sob sua responsabilidade, pendências de avaliação, relatórios necessários à supervisão e atualizações do sistema.
+Frequência: comunicação semanal e alertas sempre que houver pendências ou problemas que afetem a supervisão.
+
+5. Baixo poder e alto interesse — Estagiários
+Estratégia: Manter informados.
+O que recebem: orientações de uso, atualizações sobre funcionalidades, avisos de prazos e informações sobre o registro dos atendimentos.
+Frequência: comunicação semanal durante a implantação e notificações conforme as atividades e os prazos.
+

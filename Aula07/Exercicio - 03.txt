@@ -1,0 +1,18 @@
+ex03.md — Interessados do controle de estágio supervisionado
+
+1. Aluno estagiário
+O que se cobra: preencher e entregar o plano de atividades, o termo de compromisso, os relatórios parciais e o relatório final dentro dos prazos estabelecidos.
+O que acontece se não entregar: o sistema envia notificações e registra o atraso. Se o prazo for ultrapassado, sinaliza a pendência para a coordenação, pois a falta dos documentos pode invalidar o semestre de estágio.
+
+2. Orientador da instituição
+O que se cobra: acompanhar o estágio, avaliar o aluno e entregar a avaliação do orientador dentro do prazo.
+O que acontece se não entregar: o sistema envia lembretes e registra a pendência. Se o atraso continuar, encaminha um alerta à coordenação para que ela tome providências.
+
+3. Coordenação de estágios
+O que se cobra: administrar os estágios, acompanhar os prazos, verificar documentos e resolver pendências.
+O que acontece se não entregar: o sistema registra as pendências administrativas e alerta os responsáveis, permitindo que a instituição acompanhe os problemas e tome medidas corretivas.
+
+4. Supervisor da empresa
+O que se cobra: acompanhar as atividades do aluno e preencher a avaliação do supervisor da empresa dentro do prazo.
+O que acontece se não entregar: como o supervisor não pertence à instituição, não participa das reuniões, não cria conta no sistema e não responde aos e-mails, o projeto não deve depender exclusivamente da colaboração dele. O sistema deve permitir que a coordenação registre a ausência da avaliação, envie a solicitação por um canal alternativo e disponibilize um procedimento de escalonamento para que a instituição entre em contato com a empresa e busque outro supervisor autorizado, se necessário. A pendência deve permanecer registrada até ser resolvida, sem marcar a avaliação como concluída indevidamente.
+

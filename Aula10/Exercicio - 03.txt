@@ -1,0 +1,39 @@
+ex03.md: Pipeline emergencial do Delivery
+
+Recomendação ao dono do restaurante
+Entendo a preocupação do dono, pois um pipeline de 14 minutos pode causar prejuízos quando existe uma falha urgente no pagamento e os pedidos ficam acumulados. Entretanto, permitir que qualquer pessoa pule todas as verificações representa um risco para o sistema.
+
+Minha recomendação é implementar um procedimento de emergência (break-glass), permitindo uma liberação excepcional, mas com regras e responsabilidades bem definidas.
+
+(i) O botão de emergência deve existir?
+
+Sim, mas seu uso deve ser restrito e controlado.
+
+As condições seriam:
+- Quem pode usar: somente o responsável técnico ou um desenvolvedor autorizado, com aprovação do responsável pelo sistema.
+- Quando usar: apenas em situações críticas, como falhas no pagamento que estejam impedindo o funcionamento do delivery e causando prejuízos.
+- Registro obrigatório: documentar o motivo da liberação, responsável, horário, alteração realizada e verificações ignoradas.
+- Revisão posterior: depois da emergência, revisar o código integrado, executar os testes que foram ignorados e registrar as medidas corretivas.
+O botão não deve se tornar um atalho para economizar tempo em entregas comuns. Seu uso precisa ser excepcional e auditável.
+
+(ii) O que mudar no pipeline ou no processo?
+
+Para que as emergências não dependam constantemente do botão, recomendo melhorar o pipeline:
+1. Paralelizar testes: executar verificações independentes simultaneamente para diminuir o tempo total.
+2. Priorizar testes críticos: garantir que os testes relacionados ao pagamento e aos pedidos sejam executados rapidamente.
+3. Separar etapas demoradas: deixar testes de carga e verificações mais demoradas para etapas posteriores, quando apropriado.
+4. Criar um fluxo de correção urgente: permitir que correções críticas sejam priorizadas sem eliminar as verificações essenciais.
+5. Automatizar testes de pagamento: criar testes rápidos para identificar falhas nas operações mais importantes do sistema.
+O objetivo é reduzir os 14 minutos e permitir que correções urgentes sejam entregues com segurança.
+
+(iii) O que se perde com essa recomendação?
+
+Mesmo com o procedimento emergencial, existe uma perda de segurança e confiabilidade quando uma alteração entra em produção sem passar por todas as verificações.
+
+Os principais riscos são:
+- Possibilidade de introduzir novos defeitos.
+- Falhas que poderiam ser identificadas pelo pipeline.
+- Problemas de integração com outras partes do sistema.
+- Necessidade de correções posteriores e possíveis prejuízos.
+Além disso, o procedimento de emergência exige documentação, revisão e responsabilidade técnica.
+

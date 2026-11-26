@@ -1,0 +1,63 @@
+ex02.md: Problemas no pipeline e integração contínua
+
+A análise deve relacionar cada fala a uma falha de processo ou configuração do CI/CD. Não basta pedir mais atenção: é necessário corrigir a causa do problema.
+
+Abaixo, organizei cada situação em três partes: problema, seção da aula e correção proposta.
+(a) Pipeline vermelho desde terça, mas o time continua integrando
+Problema: O time está ignorando uma falha persistente no pipeline. Isso significa que o processo de integração contínua perdeu sua função de identificar e impedir que problemas avancem.
+
+Seção da aula: Integração contínua (CI) e pipeline como mecanismo de controle de qualidade.
+
+O que eu mudaria:
+- Investigar e corrigir o teste que está falhando.
+- Impedir novas integrações enquanto as verificações obrigatórias estiverem reprovadas.
+- Se for necessário desativar temporariamente o teste, registrar o problema e estabelecer um prazo para correção.
+(b) Teste de login falha uma vez a cada cinco execuções
+Problema: É um Flaky Test, ou seja, um teste instável que apresenta resultados diferentes sem que necessariamente tenha ocorrido uma alteração no código.
+
+Executar novamente até passar não resolve a causa e pode esconder defeitos reais.
+
+Seção da aula: Testes automatizados e confiabilidade do pipeline.
+
+O que eu mudaria:
+- Investigar possíveis problemas de concorrência, tempo de resposta, dependências externas ou dados de teste.
+- Tornar o teste reproduzível, isolando os dados e o ambiente.
+- Corrigir a causa da instabilidade em vez de depender de novas tentativas.
+(c) Cobertura aumentou de 61% para 91%, mas os defeitos continuam iguais
+Problema: O time está tratando a cobertura de código como sinônimo de qualidade.
+
+A cobertura mostra quanto do código foi executado pelos testes, mas não garante que eles estejam verificando corretamente os resultados.
+
+Aumentar a porcentagem sem melhorar a capacidade de encontrar defeitos significa otimizar uma métrica sem melhorar o produto.
+
+Seção da aula: Aula 10 — Qualidade que se mede, seção 6 (métricas de qualidade).
+
+O que eu mudaria:
+- Não aumentar simplesmente a meta de cobertura para 95%.
+- Avaliar se os testes realmente verificam as regras de negócio.
+- Criar testes para cenários de erro, limites e situações inesperadas.
+- Acompanhar a quantidade de defeitos encontrados na homologação.
+(d) O main aceita integração com o pipeline falhando
+Problema: A branch principal não possui proteção adequada. Isso permite integrar código que não passou pelas verificações de qualidade.
+
+Consequentemente, o main pode acumular erros e comprometer as próximas entregas.
+
+Seção da aula: Integração contínua, proteção de branches e critérios de integração.
+
+O que eu mudaria:
+- Configurar proteção da branch main.
+- Exigir aprovação das verificações obrigatórias do pipeline.
+- Bloquear merges enquanto houver verificações reprovadas.
+- Exigir Pull Request para integrar alterações.
+(e) Pipeline instala sempre a versão mais nova das bibliotecas
+Problema: Falta de controle das versões das dependências.
+
+Quando o pipeline instala automaticamente as versões mais recentes, uma biblioteca pode sofrer alterações e incompatibilidades, quebrando o build mesmo sem mudanças no código do projeto.
+
+Seção da aula: Aula 13 — Versão, mudança e configuração, seção 2 (controle de dependências e reprodutibilidade).
+
+O que eu mudaria:
+- Utilizar um arquivo lockfile para registrar as versões exatas das dependências.
+- Fazer o pipeline instalar as versões registradas nesse arquivo.
+- Atualizar dependências de maneira controlada, por meio de Pull Requests.
+- Executar os testes antes de aceitar atualizações.

@@ -1,0 +1,53 @@
+ex03.md: Manutenção e evolução do Delivery
+
+Recomendação ao dono do delivery
+Minha recomendação é equilibrar as quatro funcionalidades novas com a manutenção do sistema que já está em funcionamento há dois anos.
+
+Antes de investir em novas funcionalidades, precisamos resolver problemas que podem aumentar os custos de desenvolvimento, comprometer a segurança dos pagamentos ou gerar despesas futuras.
+
+(i) Classificação das pendências e decisões
+
+(a) Regra do frete duplicada em três lugares
+- Tipo de manutenção: Corretiva e perfectiva (melhoria estrutural).
+- Decisão: Pagar agora
+- Motivo: A regra duplicada aumenta o tempo de manutenção. Uma alteração simples leva uma semana porque precisa ser realizada em três lugares diferentes. Centralizar essa regra reduzirá o custo e o tempo das próximas mudanças.
+
+(b) 14 Feature Flags, sendo 9 ligadas para todos há mais de seis meses
+- Tipo de manutenção: Perfectiva (melhoria e simplificação do código).
+- Decisão: Agendar
+- Motivo: As flags que já estão ligadas para todos perderam sua função de controlar liberações graduais. Devem ser removidas de maneira organizada, evitando acúmulo de código desnecessário. As outras cinco precisam ser avaliadas antes da remoção.
+
+(c) Biblioteca de pagamento desatualizada
+- Tipo de manutenção: Adaptativa e preventiva.
+- Decisão: Pagar agora
+- Motivo: A biblioteca está duas versões principais atrasada e deixará de receber correções de segurança em março. A atualização é necessária para manter a compatibilidade e proteger os pagamentos dos clientes.
+
+(d) Relatório de vendas por bairro, solicitado apenas três vezes em um ano
+- Tipo de manutenção: Perfectiva (funcionalidade de baixa utilização).
+- Decisão: Não pagar
+- Motivo: A baixa frequência de utilização não justifica investir tempo e dinheiro nessa funcionalidade neste momento. Recomendo retirar essa solicitação da lista de prioridades.
+
+(ii) Duas pendências mais importantes traduzidas para o negócio
+1. Biblioteca de pagamento desatualizada — segurança financeira
+
+A biblioteca utilizada para processar os pagamentos deixará de receber atualizações de segurança em março.
+
+Se não atualizarmos antes desse prazo, o restaurante poderá ficar exposto a vulnerabilidades que comprometem as transações financeiras e os dados envolvidos nos pagamentos.
+
+Atualizar agora significa investir para evitar prejuízos financeiros, problemas de segurança e possíveis interrupções no recebimento dos pedidos.
+
+2. Regra do frete duplicada — perda de tempo e dinheiro
+
+Atualmente, qualquer alteração no cálculo do frete leva aproximadamente uma semana porque a mesma regra está espalhada em três partes do sistema.
+
+Ao centralizar essa regra, o time poderá realizar alterações em um único lugar, reduzindo o tempo de desenvolvimento e liberando mais horas para criar as quatro funcionalidades novas que o restaurante deseja.
+
+(iii) O que se perde com essa recomendação?
+Ao priorizar a manutenção, algumas funcionalidades novas poderão sofrer atrasos.
+
+As principais perdas são:
+- Prazo: parte do tempo que seria utilizado nas quatro funcionalidades novas será direcionada à atualização da biblioteca de pagamento e à reorganização da regra do frete.
+- Funcionalidades: o relatório de vendas por bairro não será desenvolvido neste momento.
+- Planejamento: a limpeza das Feature Flags também consumirá tempo que poderia ser utilizado em novas entregas.
+Entretanto, essas decisões ajudam a evitar que o sistema fique cada vez mais caro e difícil de manter.
+

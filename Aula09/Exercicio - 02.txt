@@ -1,0 +1,53 @@
+2. ex02.md — Versionamento semântico e CHANGELOG
+Situação inicial: API na versão 2.4.1.
+
+2.1. Numeração das versões
+Mudança | Versão | Justificativa
+
+(a) Corrige arredondamento do frete -> 2.4.2	
+PATCH: corrige um defeito sem alterar a compatibilidade.
+
+(b) Acrescenta campo opcional observacao -> 2.5.0
+MINOR: adiciona funcionalidade sem obrigar os consumidores a enviar o novo campo.
+
+(c) Remove pagamento por boleto	-> 3.0.0
+MAJOR: quebra a compatibilidade porque o aplicativo do entregador ainda consulta essa forma de pagamento.
+
+(d) Corrige falha de segurança na biblioteca -> 3.0.1
+PATCH: corrige um problema de segurança sem alterar a interface pública.
+
+(e) Acrescenta filtro por forma de pagamento -> 3.1.0
+MINOR: adiciona uma funcionalidade compatível com os consumidores existentes.
+
+2.2. CHANGELOG
+
+# Changelog
+
+Todas as mudanças importantes deste projeto serão documentadas aqui.
+
+Este projeto segue o Versionamento Semântico (SemVer).
+
+## [3.1.0] - [data]
+
+### Adicionado
+- Adicionado filtro de pedidos por forma de pagamento.
+
+## [3.0.1] - [data]
+
+### Segurança
+- Corrigida falha de segurança identificada na biblioteca de pagamento.
+
+## [3.0.0] - [data]
+
+### Removido
+- Removida a opção de pagamento por boleto da API.
+
+## [2.5.0] - [data]
+
+### Adicionado
+- Adicionado o campo opcional `observacao` no pedido.
+
+## [2.4.2] - [data]
+
+### Corrigido
+- Corrigido o arredondamento do valor do frete.

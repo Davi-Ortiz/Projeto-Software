@@ -1,0 +1,80 @@
+2. ex02.md — Design Thinking: Achados e perdidos do campus
+
+Objetivo: aplicar as cinco etapas do Design Thinking ao projeto de achados e perdidos do campus.
+
+O cenário apresenta uma portaria que recebe objetos perdidos, guarda os itens em uma prateleira e precisa ajudar a encontrar seus respectivos donos. Além disso, objetos de valor ficam guardados em armário fechado e os itens não reclamados devem ser doados após 90 dias, com comprovação do prazo. 
+
+
+1. Imersão (Empatia)
+Entendendo a realidade das pessoas envolvidas no processo.
+
+Pessoas envolvidas:
+- Funcionários da portaria, responsáveis por receber e guardar os objetos.
+- Alunos e funcionários que perdem seus pertences.
+- Pessoas que encontram objetos e os entregam na portaria.
+- Responsáveis pela administração do campus.
+
+Problemas identificados:
+- Os objetos ficam armazenados em uma prateleira, dificultando a organização.
+- Quem perdeu algum pertence precisa ir pessoalmente à portaria perguntar.
+- Não existe um processo eficiente para relacionar objetos encontrados com pessoas que os perderam.
+- Existe a necessidade de controlar os 90 dias antes da doação.
+- A instituição precisa comprovar que respeitou esse prazo.
+
+Resultado da imersão: 
+percebemos que o problema não é simplesmente a ausência de um sistema, mas a dificuldade de organizar, localizar e acompanhar os objetos perdidos.
+
+2. Definição (Problema)
+Com base nas informações levantadas, definimos o verdadeiro problema.
+
+Enunciado do problema:
+
+A portaria do campus não possui um processo centralizado e eficiente para registrar, organizar e acompanhar os objetos encontrados, fazendo com que os proprietários tenham dificuldade para localizar seus pertences e que os funcionários enfrentem dificuldades para controlar o armazenamento e os prazos de destinação dos objetos.
+
+Essa definição é diferente do pedido inicial porque não parte da ideia de simplesmente desenvolver um sistema. Ela identifica as dificuldades operacionais que precisam ser resolvidas.
+
+3. Ideação
+Nesta etapa, levantamos as possíveis soluções para os problemas identificados.
+
+Ideias propostas:
+1. Criar um catálogo digital dos objetos encontrados, com descrição, data e local onde foram encontrados.
+2. Permitir que alunos e funcionários consultem os objetos disponíveis pela internet.
+3. Criar um formulário para registrar objetos perdidos.
+4. Implementar uma funcionalidade para comparar objetos perdidos com objetos encontrados.
+5. Criar alertas para os funcionários quando um objeto estiver próximo de completar 90 dias armazenado.
+6. Gerar relatórios que comprovem a data de recebimento e a destinação dos objetos.
+Ideia prioritária: criar um catálogo digital simples, com cadastro e consulta de objetos, além de controle dos prazos de armazenamento.
+
+4. Prototipagem
+Nesta etapa, construimos uma representação simples da solução para verificar se ela atende às necessidades identificadas.
+
+Protótipo proposto:
+
+Desenvolver um protótipo de baixa fidelidade com as seguintes telas:
+
+- Tela inicial: lista de objetos encontrados.
+- Cadastro de objeto: descrição, categoria, local encontrado, data e fotografia.
+- Consulta de objetos: pesquisa por nome, categoria ou local.
+- Registro de objeto perdido: formulário para informar características do pertence.
+- Controle administrativo: acompanhamento dos objetos armazenados e dos prazos de 90 dias.
+
+O protótipo não precisa possuir banco de dados ou funcionalidades completas. O objetivo é apresentar visualmente como a solução funcionaria.
+
+5. Testes
+Nesta última etapa, apresentamos o protótipo às pessoas envolvidas e verificar se ele resolve os problemas identificados.
+
+Testes propostos:
+1. Solicitar que um funcionário da portaria cadastre um objeto encontrado.
+2. Pedir que um aluno localize determinado objeto utilizando a consulta digital.
+3. Simular o registro de um objeto perdido.
+4. Verificar se o funcionário consegue identificar os objetos próximos de completar 90 dias.
+5. Avaliar se o sistema permite consultar o histórico de recebimento e destinação dos objetos.
+
+Critérios de avaliação:
+
+- Facilidade de utilização.
+- Rapidez para localizar objetos.
+- Facilidade para cadastrar novos itens.
+- Capacidade de controlar os prazos.
+- Clareza das informações apresentadas.
+Resultado esperado: validar se o protótipo facilita o trabalho da portaria e melhora a experiência das pessoas que perderam seus pertences, antes de iniciar o desenvolvimento completo.

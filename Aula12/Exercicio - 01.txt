@@ -1,0 +1,37 @@
+ex01.md: Monitoramento, SLO e logs estruturados
+
+(i) Classificação dos seis alertas
+Nem toda informação precisa gerar um alerta que acorde alguém. Devemos separar situações que exigem ação imediata das métricas que servem apenas para acompanhar o comportamento do sistema.
+
+Item	Situação	Classificação	Justificativa
+(a)	Processador acima de 80%	Métrica de painel	O uso elevado deve ser acompanhado, mas não significa necessariamente uma falha.
+(b)	Memória acima de 70%	Métrica de painel	Permite acompanhar o consumo e identificar tendências de crescimento.
+(c)	Pedidos confirmados abaixo de 90% por 10 minutos	Alerta	Indica possível falha no fluxo principal do delivery, exigindo investigação imediata.
+(d)	Disco acima de 85%	Métrica de painel	A porcentagem isolada não indica quando o disco ficará cheio; é necessário acompanhar a velocidade de crescimento.
+(e)	Um pedido demorou mais de 10 segundos	Apagar	Um pedido isolado não representa necessariamente um problema; deve-se acompanhar percentis de latência.
+(f)	Mais de 2% de erros no pagamento por 5 minutos	Alerta	Indica possível falha financeira que pode impedir os clientes de concluir pagamentos.
+
+
+Observação: No item (d), seria mais útil criar um alerta baseado na previsão de esgotamento do espaço, por exemplo: disco com previsão de ficar cheio em menos de 4 horas.
+
+No item (e), podemos acompanhar o percentil P95 ou P99 do tempo de confirmação dos pedidos, identificando lentidão sem gerar alertas para cada pedido individual.
+
+(ii) Proposta de SLO e orçamento de erro
+O SLO (Service Level Objective) é o objetivo de confiabilidade que o sistema deve atingir durante determinado período.
+
+Para o delivery, proponho:
+- Indicador: percentual de pedidos confirmados com sucesso.
+- Objetivo: 99,5% dos pedidos devem ser confirmados com sucesso.
+- Janela: mensal.
+Considerando que o delivery recebe 8.000 pedidos por mês:
+
+Cálculo do orçamento de erro:
+8.000 X (1 - 0,995)
+8.000 X 0,005 = 40
+
+
+Interpretação: O sistema pode apresentar até 40 pedidos que não atendam ao indicador de sucesso durante o mês, mantendo o SLO de 99,5%.
+
+Se ultrapassar esse limite, será necessário investigar as causas e priorizar melhorias na confiabilidade.
+(iii) Log estruturado — pedido cancelado pelo cliente
+Um log estruturado registra os acontecimentos do sistema em campos organizados, facilitando pesquisas, filtros e investigações.

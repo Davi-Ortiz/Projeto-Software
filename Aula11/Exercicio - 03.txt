@@ -1,0 +1,64 @@
+ex03.md: Lançamento do Pix com implantação gradual
+
+Recomendação ao dono do delivery
+Minha recomendação é implantar o código do Pix na segunda-feira, mas controlar sua liberação por meio de uma Feature Flag, realizando testes e liberações graduais durante a semana.
+
+Assim, no sábado, às 19h, o Pix já estará testado e funcionando. O anúncio do influenciador poderá coincidir com a liberação para todos os clientes, sem que o lançamento seja a primeira vez que o sistema processa um pagamento real.
+
+(i) Plano de implantação e liberação — dia a dia
+É importante diferenciar:
+- Implantar: colocar o código da funcionalidade no ambiente de produção, mesmo que esteja desligado.
+- Liberar: ativar a funcionalidade para determinados usuários por meio de uma Feature Flag.
+
+Dia	Implantação	Liberação
+Segunda-feira	Implantar o código do Pix em produção.	Pix desligado para todos os clientes.
+Terça-feira	Manter a versão implantada.	Liberar para funcionários e equipe interna.
+Quarta-feira	Manter a versão implantada.	Liberar para 5% dos clientes selecionados.
+Quinta-feira	Manter a versão implantada.	Ampliar para 20% dos clientes.
+Sexta-feira	Manter a versão implantada.	Ampliar para 50% dos clientes, acompanhando os resultados.
+Sábado, 18h	Código já implantado e validado.	Preparar a liberação total.
+Sábado, 19h	Nenhuma nova implantação necessária.	Liberar o Pix para 100% dos clientes durante o anúncio.
+
+Dessa forma, o lançamento público acontece no sábado, mas o sistema já terá recebido pagamentos reais durante a semana.
+
+(ii) Critérios para avançar ou voltar atrás
+Durante os testes, devem ser acompanhados indicadores que demonstrem se o pagamento está funcionando corretamente.
+
+Indicadores principais:
+
+Indicador					Critério para avançar
+
+Taxa de pagamentos aprovados			Igual ou superior a 98%
+Pagamentos duplicados				Zero ocorrências
+Pagamentos não reconhecidos			Zero ocorrências
+Erros na integração com o banco			Nenhum erro crítico
+Tempo de confirmação				Dentro do limite esperado pelo provedor
+Reclamações de clientes				Sem aumento significativo
+
+Quando avançar:
+- Quando a taxa de aprovação atingir pelo menos 98%.
+- Quando não houver pagamentos duplicados ou não reconhecidos.
+- Quando os testes demonstrarem estabilidade durante cada etapa.
+- Quando a equipe responsável validar os resultados.
+
+Quando voltar atrás:
+- Se houver pagamentos duplicados.
+- Se pagamentos forem descontados e não reconhecidos pelo sistema.
+- Se a taxa de aprovação ficar abaixo de 98%.
+- Se ocorrerem erros críticos na comunicação com o provedor.
+Nesse caso, a equipe deverá desligar imediatamente a Feature Flag do Pix, mantendo o pagamento por cartão disponível.
+
+(iii) O que se perde com essa recomendação?
+A principal desvantagem é que alguns clientes terão acesso ao Pix antes do anúncio oficial do influenciador.
+
+Isso significa que o lançamento não será uma novidade absoluta para todos os usuários no sábado, pois parte dos clientes já terá utilizado a funcionalidade durante a semana.
+
+Além disso:
+- O dono poderá perder parte do impacto de exclusividade do anúncio.
+- Alguns clientes poderão comentar sobre o Pix antes da campanha.
+- Será necessário acompanhar os indicadores durante toda a semana.
+Por outro lado, essa estratégia reduz significativamente o risco de o lançamento apresentar problemas justamente no momento em que o influenciador divulgar o serviço.		
+		
+		
+		
+		

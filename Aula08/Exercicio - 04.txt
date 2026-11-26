@@ -1,0 +1,47 @@
+ex04.md — Identificação de desperdícios no processo
+
+Objetivo: identificar três desperdícios existentes no fluxo de trabalho e propor melhorias utilizando os princípios Lean.
+
+O processo apresenta os seguintes problemas:
+- O item é analisado por uma pessoa.
+- Aguarda em média quatro dias por revisão.
+- Retorna 30% das vezes por não atender a critérios que não estavam documentados.
+- O responsável pela revisão também atende chamados de outros dois projetos.
+1. Desperdício: Espera
+Problema identificado:
+
+O item aguarda, em média, quatro dias para passar pela revisão. Esse tempo representa desperdício, pois o trabalho fica parado aguardando uma atividade que ainda não foi realizada.
+
+Melhoria proposta:
+
+Organizar uma fila de revisão com prioridades definidas, estabelecer um prazo máximo para análise e reservar períodos específicos na agenda do revisor para realizar essas atividades.
+
+Resultado esperado: reduzir o tempo de espera e aumentar a velocidade de conclusão dos itens.
+2. Desperdício: Defeitos e retrabalho
+Problema identificado:
+
+Cerca de 30% dos itens retornam porque não atendem a critérios que não estavam documentados.
+
+Isso gera retrabalho, pois a equipe precisa corrigir atividades que poderiam ter sido realizadas corretamente desde o início.
+
+Melhoria proposta:
+
+Criar critérios de aceitação documentados e compartilhados com todos os envolvidos antes do início da execução.
+
+Também é importante estabelecer uma lista de verificação para que os responsáveis possam validar os itens antes de encaminhá-los para revisão.
+
+Resultado esperado: diminuir a quantidade de itens devolvidos e evitar correções desnecessárias.
+3. Desperdício: Má alocação de recursos e excesso de atividades simultâneas
+Problema identificado:
+
+O responsável pela revisão também atende chamados de outros dois projetos.
+
+Essa divisão de atenção pode gerar interrupções constantes, dificuldade de priorização e acúmulo de atividades pendentes.
+
+O problema não está apenas no fluxo de trabalho, mas também na maneira como as pessoas estão alocadas.
+
+Melhoria proposta:
+
+Reavaliar a distribuição das responsabilidades e reservar uma capacidade específica do profissional para as revisões. Caso necessário, redistribuir parte dos chamados ou disponibilizar outro profissional para apoiar essa atividade.
+
+Resultado esperado: reduzir interrupções, melhorar a disponibilidade do revisor e tornar o processo mais previsível.

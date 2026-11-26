@@ -1,0 +1,13 @@
+1. ex01.md — Escolha da abordagem
+
+(a) Cadastro leva de 2 a 14 dias para ser aprovado, sem que se saiba por quê. 
+-> Abordagem: Lean.
+
+(b) A diretoria quer um aplicativo, mas ninguém sabe qual problema ele resolve.
+-> Abordagem: Design Thinking.
+
+(c) Dois fundadores vão gastar a reserva construindo algo que talvez ninguém queira.
+-> Abordagem: Lean Startup.
+
+(d) O time entrega no prazo, mas 40% do que entrega nunca é usado.
+-> Abordagem escolhida: Lean.
